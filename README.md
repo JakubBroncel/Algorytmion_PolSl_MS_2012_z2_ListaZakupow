@@ -21,7 +21,7 @@ wej.txt ---> ZSH script ---> wyj.txt ---> Python reporting script ---> web repor
 The five connections in the workflow are:
 
 1. `wej.txt` -> ZSH script: picks up input data from the input directory.
-2. ZSH script -> computation program: invokes the standalone executable responsible for the calculations (either an executable Python 3 script or a compiled/packaged executable, kept separate from the reporting script).
+2. ZSH script -> computation program in Python.
 3. ZSH script -> `wyj.txt`: directs the resulting output data into the output directory.
 4. `wyj.txt` -> Python reporting script: reads the processed output data for presentation.
 5. Python reporting script -> web report: generates the final web-based report.
